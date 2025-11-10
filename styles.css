@@ -1,0 +1,23 @@
+.body{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(230, 230, 230);
+    padding: 20px;
+}
+
+h1{
+    color: black;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    background-color: rgb(72, 72, 182);
+    text-align: center;
+}
+
+picture img{
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(5, 5, 5);
+    
+}
+
